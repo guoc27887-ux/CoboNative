@@ -80,7 +80,8 @@ struct WeiboPic: Identifiable {
 
 // MARK: - Status (mblog)
 
-struct WeiboStatus: Identifiable {
+// Reference type: a status recursively embeds its retweeted status.
+final class WeiboStatus: Identifiable {
     let id: String
     let createdAtRaw: String
     let textHTML: String
